@@ -56,7 +56,7 @@ Simply enter any topic and watch as the AI creates a comprehensive blog post wit
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Salman313ali/AI-Blog-Writer.git
+   https://github.com/Usamafiaz35/AI_Blog_Writer.git
    cd ai-blog-writer
    ```
 
@@ -210,7 +210,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-If you have any questions or need help, please open an issue on GitHub or contact me at [salman313ali@gmail.com].
+If you have any questions or need help, please open an issue on GitHub or contact me at [usamafiaz35@gmail.com].
 
 ---
 
